@@ -124,9 +124,9 @@ Located in `/queries/`
 | No Approval; USD Amount > $1000 | `usd_amount > 1000` and `approved_by` is null | 75 | $270,789.93 |
 
 **Findings:**
-- 713 violation rows map to 605 distinct transactions. 108 transactions fail two checks, so dollar totals should not be summed across violation types.
-- Only 13 receipts exist in the whole database, so the missing-receipt rule flags every posted Q1 transaction. In a real environment, that result would point to a systemic collection problem and a need for a policy threshold, not individual misses.
-- The highest-risk group is the 75 unapproved transactions over $1,000, about $270.8K in total.
+- 1,857 violation rows map to 1,576 distinct transactions. 281 transactions fail two checks, so dollar totals should not be summed across violation types.
+- Only 13 receipts exist in the whole database, so the missing-receipt rule flags 1,576 of the 1,589 posted Q1 transactions (99%). In a real environment, that would point to a systemic collection problem and a need for a policy threshold, not individual misses.
+- The highest-risk group is the 204 unapproved transactions over $1,000, about $750.7K in total.
 
 **Concepts:** CREATE VIEW, LEFT JOIN anti-join (`IS NULL` on the right side), UNION ALL vs UNION, label column for categorizing rows, sargable date range (`>= start AND < next period`), GROUP BY summary over a view
 
