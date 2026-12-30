@@ -1,0 +1,121 @@
+site_id,customer_id,site_name,site_type
+S001,C001,Grocery 001,Grocery
+S002,C002,Grocery 002,Grocery
+S003,C003,Clinic 003,Clinic
+S004,C004,Pharmacy 004,Pharmacy
+S005,C005,Clinic 005,Clinic
+S006,C006,Grocery 006,Grocery
+S007,C007,Grocery 007,Grocery
+S008,C008,Clinic 008,Clinic
+S009,C009,Distribution Center 009,Distribution Center
+S010,C010,Grocery 010,Grocery
+S011,C011,Pharmacy 011,Pharmacy
+S012,C012,Clinic 012,Clinic
+S013,C013,Pharmacy 013,Pharmacy
+S014,C014,Pharmacy 014,Pharmacy
+S015,C015,Distribution Center 015,Distribution Center
+S016,C016,Grocery 016,Grocery
+S017,C017,Distribution Center 017,Distribution Center
+S018,C018,Distribution Center 018,Distribution Center
+S019,C019,Grocery 019,Grocery
+S020,C020,Grocery 020,Grocery
+S021,C021,Grocery 021,Grocery
+S022,C022,Grocery 022,Grocery
+S023,C023,Distribution Center 023,Distribution Center
+S024,C024,Distribution Center 024,Distribution Center
+S025,C025,Distribution Center 025,Distribution Center
+S026,C026,Pharmacy 026,Pharmacy
+S027,C027,Distribution Center 027,Distribution Center
+S028,C028,Distribution Center 028,Distribution Center
+S029,C029,Pharmacy 029,Pharmacy
+S030,C030,Grocery 030,Grocery
+S031,C031,Distribution Center 031,Distribution Center
+S032,C032,Pharmacy 032,Pharmacy
+S033,C033,Distribution Center 033,Distribution Center
+S034,C034,Pharmacy 034,Pharmacy
+S035,C035,Clinic 035,Clinic
+S036,C036,Clinic 036,Clinic
+S037,C037,Pharmacy 037,Pharmacy
+S038,C038,Pharmacy 038,Pharmacy
+S039,C039,Distribution Center 039,Distribution Center
+S040,C040,Distribution Center 040,Distribution Center
+S041,C001,Distribution Center 041,Distribution Center
+S042,C002,Distribution Center 042,Distribution Center
+S043,C003,Grocery 043,Grocery
+S044,C004,Distribution Center 044,Distribution Center
+S045,C005,Clinic 045,Clinic
+S046,C006,Clinic 046,Clinic
+S047,C007,Grocery 047,Grocery
+S048,C008,Pharmacy 048,Pharmacy
+S049,C009,Clinic 049,Clinic
+S050,C010,Distribution Center 050,Distribution Center
+S051,C011,Clinic 051,Clinic
+S052,C012,Clinic 052,Clinic
+S053,C013,Clinic 053,Clinic
+S054,C014,Clinic 054,Clinic
+S055,C015,Distribution Center 055,Distribution Center
+S056,C016,Clinic 056,Clinic
+S057,C017,Distribution Center 057,Distribution Center
+S058,C018,Clinic 058,Clinic
+S059,C019,Grocery 059,Grocery
+S060,C020,Distribution Center 060,Distribution Center
+S061,C021,Clinic 061,Clinic
+S062,C022,Grocery 062,Grocery
+S063,C023,Pharmacy 063,Pharmacy
+S064,C024,Pharmacy 064,Pharmacy
+S065,C025,Pharmacy 065,Pharmacy
+S066,C026,Pharmacy 066,Pharmacy
+S067,C027,Distribution Center 067,Distribution Center
+S068,C028,Grocery 068,Grocery
+S069,C029,Grocery 069,Grocery
+S070,C030,Grocery 070,Grocery
+S071,C031,Clinic 071,Clinic
+S072,C032,Clinic 072,Clinic
+S073,C033,Clinic 073,Clinic
+S074,C034,Distribution Center 074,Distribution Center
+S075,C035,Distribution Center 075,Distribution Center
+S076,C036,Clinic 076,Clinic
+S077,C037,Distribution Center 077,Distribution Center
+S078,C038,Clinic 078,Clinic
+S079,C039,Distribution Center 079,Distribution Center
+S080,C040,Clinic 080,Clinic
+S081,C001,Pharmacy 081,Pharmacy
+S082,C002,Pharmacy 082,Pharmacy
+S083,C003,Grocery 083,Grocery
+S084,C004,Distribution Center 084,Distribution Center
+S085,C005,Distribution Center 085,Distribution Center
+S086,C006,Distribution Center 086,Distribution Center
+S087,C007,Grocery 087,Grocery
+S088,C008,Clinic 088,Clinic
+S089,C009,Distribution Center 089,Distribution Center
+S090,C010,Pharmacy 090,Pharmacy
+S091,C011,Distribution Center 091,Distribution Center
+S092,C012,Distribution Center 092,Distribution Center
+S093,C013,Distribution Center 093,Distribution Center
+S094,C014,Clinic 094,Clinic
+S095,C015,Clinic 095,Clinic
+S096,C016,Distribution Center 096,Distribution Center
+S097,C017,Grocery 097,Grocery
+S098,C018,Clinic 098,Clinic
+S099,C019,Pharmacy 099,Pharmacy
+S100,C020,Clinic 100,Clinic
+S101,C021,Clinic 101,Clinic
+S102,C022,Clinic 102,Clinic
+S103,C023,Pharmacy 103,Pharmacy
+S104,C024,Pharmacy 104,Pharmacy
+S105,C025,Clinic 105,Clinic
+S106,C026,Pharmacy 106,Pharmacy
+S107,C027,Grocery 107,Grocery
+S108,C028,Clinic 108,Clinic
+S109,C029,Grocery 109,Grocery
+S110,C030,Grocery 110,Grocery
+S111,C031,Clinic 111,Clinic
+S112,C032,Distribution Center 112,Distribution Center
+S113,C033,Grocery 113,Grocery
+S114,C034,Clinic 114,Clinic
+S115,C035,Clinic 115,Clinic
+S116,C036,Distribution Center 116,Distribution Center
+S117,C037,Pharmacy 117,Pharmacy
+S118,C038,Pharmacy 118,Pharmacy
+S119,C039,Pharmacy 119,Pharmacy
+S120,C040,Pharmacy 120,Pharmacy

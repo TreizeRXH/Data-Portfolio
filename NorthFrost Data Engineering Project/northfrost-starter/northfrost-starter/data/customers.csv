@@ -1,0 +1,44 @@
+customer_id,customer_name,region,signup_date
+C001,Customer 001,Northeast,2022-11-12
+C002,Customer 002,Northeast,2026-01-16
+C003,Customer 003,West,2026-07-23
+C004,Customer 004,West,2025-11-22
+C005,Customer 005,Southeast,2023-03-13
+C006,Customer 006,West,2023-05-19
+C007,Customer 007,Southwest,2026-06-09
+C008,Customer 008,Southwest,2023-04-21
+C009,Customer 009,Southwest,2022-11-26
+C010,Customer 010,Southeast,2024-07-25
+C011,Customer 011,West,2025-10-20
+C012,Customer 012,West,2024-04-26
+C013,Customer 013,Midwest,2024-09-26
+C014,Customer 014,Midwest,2026-09-21
+C015,Customer 015,Southwest,2025-07-22
+C016,Customer 016,West,2023-03-09
+C017,Customer 017,Northeast,2024-04-13
+C018,Customer 018,Northeast,2024-10-29
+C019,Customer 019,Northeast,2022-11-21
+C020,Customer 020,Southwest,2025-07-05
+C021,Customer 021,Southwest,2023-04-07
+C022,Customer 022,Southeast,2026-02-17
+C023,Customer 023,Southwest,2024-02-27
+C024,Customer 024,West,2023-05-13
+C025,Customer 025,West,2024-08-08
+C026,Customer 026,Northeast,2022-10-15
+C027,Customer 027,Southeast,2024-12-05
+C028,Customer 028,Northeast,2025-07-18
+C029,Customer 029,Southwest,2026-07-07
+C030,Customer 030,Southwest,2023-04-18
+C031,Customer 031,Southwest,2023-07-30
+C032,Customer 032,Southwest,2025-07-04
+C033,Customer 033,Northeast,2026-05-31
+C034,Customer 034,Southwest,2024-06-25
+C035,Customer 035,Midwest,2025-10-15
+C036,Customer 036,Midwest,2025-12-19
+C037,Customer 037,Southwest,2024-12-25
+C038,Customer 038,Southeast,2026-02-09
+C039,Customer 039,Southeast,2024-11-01
+C040,Customer 040,Northeast,2026-01-12
+C005,  CUSTOMER 005 ,southeast,2023-03-13
+C018,  CUSTOMER 018 ,northeast,2024-10-29
+C030,  CUSTOMER 030 ,southwest,2023-04-18
